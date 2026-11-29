@@ -6,7 +6,7 @@ Built for the #BuildHybridAI hackathon with **Firebase AI Logic hybrid inference
 Kestrel helps a small online shop decide which risky card payments to refund, hold or approve. It scores every payment in the browser, explains each flag with an AI that runs on the merchant's own device when it can, and checks every claim with code before it is shown. A person makes every decision.
 
 - **Live demo:** https://kestrel-d7309.web.app
-- **Demo video (3 min):** [add YouTube link]
+- **Demo video (3 min):** [https://youtu.be/0MIQPRi-TRg]
 - **Testing without Gemini Nano:** see [Try it](#try-it)
 
 ---
