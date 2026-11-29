@@ -189,10 +189,6 @@ Left behind from GhostRing: the Python server, PayPal sandbox refunds, and the R
 
 Vite, vanilla JavaScript, Firebase JS SDK (AI Logic, App Check, Hosting), Chrome's built-in Gemini Nano. No other AI model is used.
 
-## Built with AI assistance
-
-Built with Claude as a coding assistant. The scoring method, the verification design and the evaluation choices are the author's; Claude helped write and test the JavaScript and design the interface styling.
-
 ## License
 
 Apache License 2.0. See `LICENSE`.
