@@ -1,0 +1,72 @@
+[
+  {
+    "proposed": "refund",
+    "risk": 80,
+    "sim": 0.9,
+    "action": "refund",
+    "note": null
+  },
+  {
+    "proposed": "refund",
+    "risk": 59.9,
+    "sim": 0.9,
+    "action": "review",
+    "note": "refund downgraded: risk 59.9 below threshold 60"
+  },
+  {
+    "proposed": "refund",
+    "risk": 80,
+    "sim": 0.5,
+    "action": "review",
+    "note": "refund downgraded: closest confirmed fraud similarity 0.5 below 0.7"
+  },
+  {
+    "proposed": "refund",
+    "risk": 80,
+    "sim": null,
+    "action": "review",
+    "note": "refund downgraded: closest confirmed fraud similarity n/a below 0.7"
+  },
+  {
+    "proposed": "REFUND ",
+    "risk": 60,
+    "sim": 0.7,
+    "action": "refund",
+    "note": null
+  },
+  {
+    "proposed": "approve",
+    "risk": 10,
+    "sim": null,
+    "action": "approve",
+    "note": null
+  },
+  {
+    "proposed": "review",
+    "risk": 5,
+    "sim": 0.1,
+    "action": "review",
+    "note": null
+  },
+  {
+    "proposed": "delete",
+    "risk": 90,
+    "sim": 0.9,
+    "action": "review",
+    "note": "invalid action 'delete' replaced by review"
+  },
+  {
+    "proposed": "",
+    "risk": 90,
+    "sim": 0.9,
+    "action": "review",
+    "note": "invalid action '' replaced by review"
+  },
+  {
+    "proposed": null,
+    "risk": 90,
+    "sim": 0.9,
+    "action": "review",
+    "note": "invalid action '' replaced by review"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "n_new": 584,
+  "frauds_in_new": 24,
+  "top10": {
+    "flagged": 10,
+    "actual_fraud": 10,
+    "precision": 1.0
+  },
+  "top15": {
+    "flagged": 15,
+    "actual_fraud": 15,
+    "precision": 1.0
+  },
+  "top20": {
+    "flagged": 20,
+    "actual_fraud": 19,
+    "precision": 0.95
+  },
+  "base_rate": 0.041
+}

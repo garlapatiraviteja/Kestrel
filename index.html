@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Kestrel checks risky card payments for small shops. The AI runs on your device first, and every answer is verified by code before you see it." />
+    <meta name="theme-color" content="#ffffff" />
+    <script>try{var t=new URLSearchParams(location.search).get("theme")||localStorage.getItem("kestrel.theme");if(t&&t!=="mint")document.documentElement.dataset.theme=t}catch(e){}</script>
+    <title>Kestrel: fraud triage for small merchants</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2314213D'/%3E%3Cpath d='M4 11l12 5 12-5-5 12-7-4-7 4z' fill='%23F5B700'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="splash" role="status" aria-live="polite" aria-label="Loading Kestrel">
+      <div class="sp-in">
+        <svg class="sp-graph" viewBox="0 0 200 200" aria-hidden="true">
+          <g class="sp-edges" stroke="currentColor" stroke-width="2" fill="none">
+            <line style="--i:0" x1="100" y1="100" x2="170" y2="100" /><line style="--i:1" x1="100" y1="100" x2="149.5" y2="149.5" />
+            <line style="--i:2" x1="100" y1="100" x2="100" y2="170" /><line style="--i:3" x1="100" y1="100" x2="50.5" y2="149.5" />
+            <line style="--i:4" x1="100" y1="100" x2="30" y2="100" /><line style="--i:5" x1="100" y1="100" x2="50.5" y2="50.5" />
+            <line style="--i:6" x1="100" y1="100" x2="100" y2="30" /><line style="--i:7" x1="100" y1="100" x2="149.5" y2="50.5" />
+          </g>
+          <circle style="--i:0" class="sp-n bad" cx="170" cy="100" r="9" /><circle style="--i:1" class="sp-n" cx="149.5" cy="149.5" r="9" />
+          <circle style="--i:2" class="sp-n bad" cx="100" cy="170" r="9" /><circle style="--i:3" class="sp-n" cx="50.5" cy="149.5" r="9" />
+          <circle style="--i:4" class="sp-n bad" cx="30" cy="100" r="9" /><circle style="--i:5" class="sp-n" cx="50.5" cy="50.5" r="9" />
+          <circle style="--i:6" class="sp-n bad" cx="100" cy="30" r="9" /><circle style="--i:7" class="sp-n" cx="149.5" cy="50.5" r="9" />
+          <circle class="sp-core" cx="100" cy="100" r="17" />
+        </svg>
+        <h2>Kestrel</h2>
+        <p class="sp-lede">Getting your payments ready. This takes about 20 seconds.</p>
+        <div class="sp-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="splashBar"></i></div>
+        <p class="sp-pct"><span id="splashPct">0%</span></p>
+        <ul class="sp-steps">
+          <li data-step="score"><span class="ic">○</span><span id="splashScore">Scoring payments with Graph Ghost</span></li>
+          <li data-step="model"><span class="ic">○</span><span id="splashModel">Checking for the on-device AI</span></li>
+          <li data-step="fb"><span class="ic">○</span><span>Connecting to Firebase AI Logic</span></li>
+          <li data-step="queue"><span class="ic">○</span><span>Building your review queue</span></li>
+        </ul>
+        <p class="sp-tip">Tap anywhere to start waking the on-device AI while this loads.</p>
+        <button id="splashSkip" class="btn small" type="button">Skip</button>
+      </div>
+    </div>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="top">
+      <div class="top-in">
+        <div class="brand">
+          <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 11l13 5.5L29 11l-5 12.5-8-4.5-8 4.5z" /></svg>
+          <div><h1>Kestrel</h1><span class="tag">Fraud triage for small merchants</span></div>
+        </div>
+        <nav id="nav" aria-label="Sections">
+          <button data-view="queue" class="on">Review queue</button>
+          <button data-view="how">How it works</button>
+          <button data-view="proof">Proof</button>
+        </nav>
+      </div>
+    </header>
+
+    <div class="status" role="region" aria-label="System status">
+      <div class="status-in">
+        <span id="chipModel" class="chip"></span>
+        <span id="chipAC" class="chip"></span>
+        <span id="chipNet" class="chip"></span>
+        <span class="grow"></span>
+        <span class="themes" role="group" aria-label="Colour theme">Theme
+          <button class="theme-dot" type="button" data-theme="mint" title="Mint" aria-label="Mint theme" style="background:linear-gradient(135deg,#0f6b54 50%,#ff8a1f 50%)"></button>
+          <button class="theme-dot" type="button" data-theme="berry" title="Berry" aria-label="Berry theme" style="background:linear-gradient(135deg,#8a2a8c 50%,#ffb020 50%)"></button>
+          <button class="theme-dot" type="button" data-theme="ocean" title="Ocean" aria-label="Ocean theme" style="background:linear-gradient(135deg,#1b5fd6 50%,#ffd23f 50%)"></button>
+          <button class="theme-dot" type="button" data-theme="midnight" title="Midnight" aria-label="Midnight theme" style="background:linear-gradient(135deg,#130d24 50%,#ff6b8b 50%)"></button>
+        </span>
+        <label class="chip switch"><input type="checkbox" id="localOnly" /><span>Keep everything on this device</span></label>
+        <button id="setToken" class="chip link" type="button">Set test token</button>
+      </div>
+    </div>
+
+    <main id="main" tabindex="-1">
+      <p id="notice" class="notice" role="status"></p>
+
+      <section id="view-queue">
+        <div class="lede">
+          <h2>Payments to check today</h2>
+          <p>Kestrel scores every payment, asks the AI on your device first, and checks each answer before you see it. You make every decision.</p>
+        </div>
+        <div id="kpis" class="kpis" aria-live="polite"></div>
+        <div class="layout">
+          <aside aria-label="Payment queue"><div id="tabs" class="tabs" role="tablist"></div><div id="list"></div></aside>
+          <section id="detail" aria-live="polite">
+            <div class="empty">
+              <svg class="empty-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 11l13 5.5L29 11l-5 12.5-8-4.5-8 4.5z" /></svg>
+              <h3>Pick a payment to start</h3>
+              <p>You will see who it is linked to, what the AI thinks and whether code agrees, and then you choose: refund, hold or approve.</p>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section id="view-how" hidden>
+        <div class="lede">
+          <h2>How Kestrel decides</h2>
+          <p id="source"></p>
+        </div>
+        <ol class="path">
+          <li>
+            <h3>Graph Ghost scores every payment</h3>
+            <p id="aboutGhost"></p>
+          </li>
+          <li>
+            <h3>Firebase AI Logic explains it, on-device first</h3>
+            <p>Firebase AI Logic hybrid inference tries Gemini Nano on this device first, so payment data stays local. Only if that answer fails the check does it ask the cloud Gemini model, which App Check protects. The site is hosted on Firebase Hosting.</p>
+            <p id="aboutFirebase" class="sub"></p>
+            <div class="flow" role="img" aria-label="Fallback order: on-device Gemini Nano, then cloud Gemini, then a safe template. Each answer goes through the verifier.">
+              <div class="flow-step f-device"><b>On-device Gemini Nano</b><span>Nothing leaves this device</span></div>
+              <div class="flow-gate">fails the check or is unavailable</div>
+              <div class="flow-step f-cloud"><b>Cloud Gemini</b><span>AI Logic + App Check</span></div>
+              <div class="flow-gate">fails the check, or cloud is off</div>
+              <div class="flow-step f-template"><b>Safe template</b><span>Built only from the facts</span></div>
+            </div>
+          </li>
+          <li>
+            <h3>Code verifies, a person decides</h3>
+            <p>The model only proposes. Every reason it gives must be true by the facts. An amount or order reference it reads from a customer message must appear in the message. The refund rule is plain code, and a person confirms every decision. In this demo a refund is only recorded; no money moves.</p>
+            <p id="tally" class="sub">This session: nothing explained yet.</p>
+          </li>
+          <li>
+            <h3>Why hybrid suits a small shop</h3>
+            <p><b>Private.</b> When the browser has Gemini Nano, payment details are explained on the device and never sent anywhere.</p>
+            <p><b>Keeps working.</b> The on-device answer and the safe template need no connection. When you are offline, Kestrel says so and skips the cloud.</p>
+            <p><b>Only asks the cloud when needed.</b> A cloud request is made only if the on-device answer fails the check, so the cloud is a safety net, not the default.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section id="view-proof" hidden>
+        <div class="lede">
+          <h2>Proof</h2>
+          <p>Runs the full cascade on 5 payments from each risk band. Tick “Keep everything on this device” to measure the on-device model alone. Results vary between runs, so run it more than once.</p>
+        </div>
+        <div class="bench-bar">
+          <label>Repeats <select id="benchReps"><option>1</option><option selected>3</option><option>5</option></select></label>
+          <button id="benchGo" class="btn rec" type="button">Run benchmark</button>
+        </div>
+        <pre id="benchOut" aria-live="polite"></pre>
+      </section>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

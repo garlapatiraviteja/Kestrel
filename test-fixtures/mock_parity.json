@@ -1,0 +1,157 @@
+[
+  {
+    "facts": {
+      "tx_id": "TX-0135",
+      "amount": 77.89,
+      "risk_index": 100.0,
+      "rank": 1,
+      "n_new_transactions": 584,
+      "n_confirmed_frauds": 10,
+      "refund_min_risk": 60.0,
+      "refund_min_similarity": 0.7,
+      "similar_confirmed_frauds": [
+        {
+          "tx_id": "TX-0396",
+          "amount": 76.94,
+          "similarity": 0.83
+        },
+        {
+          "tx_id": "TX-0264",
+          "amount": 0.76,
+          "similarity": 0.81
+        },
+        {
+          "tx_id": "TX-0332",
+          "amount": 104.0,
+          "similarity": 0.79
+        }
+      ]
+    },
+    "text": "This $77.89 payment ranks number 1 of 584 new transactions, with a risk index of 100. Its closest match among 10 confirmed frauds is TX-0396 (similarity 0.83). Suggested action: refund.",
+    "action": "refund"
+  },
+  {
+    "facts": {
+      "tx_id": "TX-0237",
+      "amount": 0.01,
+      "risk_index": 100.0,
+      "rank": 2,
+      "n_new_transactions": 584,
+      "n_confirmed_frauds": 10,
+      "refund_min_risk": 60.0,
+      "refund_min_similarity": 0.7,
+      "similar_confirmed_frauds": [
+        {
+          "tx_id": "TX-0264",
+          "amount": 0.76,
+          "similarity": 0.89
+        },
+        {
+          "tx_id": "TX-0332",
+          "amount": 104.0,
+          "similarity": 0.75
+        },
+        {
+          "tx_id": "TX-0396",
+          "amount": 76.94,
+          "similarity": 0.74
+        }
+      ]
+    },
+    "text": "This $0.01 payment ranks number 2 of 584 new transactions, with a risk index of 100. Its closest match among 10 confirmed frauds is TX-0264 (similarity 0.89). Suggested action: refund.",
+    "action": "refund"
+  },
+  {
+    "facts": {
+      "tx_id": "TX-0657",
+      "amount": 0.01,
+      "risk_index": 100.0,
+      "rank": 3,
+      "n_new_transactions": 584,
+      "n_confirmed_frauds": 10,
+      "refund_min_risk": 60.0,
+      "refund_min_similarity": 0.7,
+      "similar_confirmed_frauds": [
+        {
+          "tx_id": "TX-0264",
+          "amount": 0.76,
+          "similarity": 0.91
+        },
+        {
+          "tx_id": "TX-0332",
+          "amount": 104.0,
+          "similarity": 0.9
+        },
+        {
+          "tx_id": "TX-0609",
+          "amount": 1.0,
+          "similarity": 0.83
+        }
+      ]
+    },
+    "text": "This $0.01 payment ranks number 3 of 584 new transactions, with a risk index of 100. Its closest match among 10 confirmed frauds is TX-0264 (similarity 0.91). Suggested action: refund.",
+    "action": "refund"
+  },
+  {
+    "facts": {
+      "tx_id": "TX-0737",
+      "amount": 0.01,
+      "risk_index": 99.9,
+      "rank": 4,
+      "n_new_transactions": 584,
+      "n_confirmed_frauds": 10,
+      "refund_min_risk": 60.0,
+      "refund_min_similarity": 0.7,
+      "similar_confirmed_frauds": [
+        {
+          "tx_id": "TX-0264",
+          "amount": 0.76,
+          "similarity": 0.94
+        },
+        {
+          "tx_id": "TX-0332",
+          "amount": 104.0,
+          "similarity": 0.91
+        },
+        {
+          "tx_id": "TX-0609",
+          "amount": 1.0,
+          "similarity": 0.9
+        }
+      ]
+    },
+    "text": "This $0.01 payment ranks number 4 of 584 new transactions, with a risk index of 99.9. Its closest match among 10 confirmed frauds is TX-0264 (similarity 0.94). Suggested action: refund.",
+    "action": "refund"
+  },
+  {
+    "facts": {
+      "tx_id": "TX-0481",
+      "amount": 99.9,
+      "risk_index": 99.9,
+      "rank": 5,
+      "n_new_transactions": 584,
+      "n_confirmed_frauds": 10,
+      "refund_min_risk": 60.0,
+      "refund_min_similarity": 0.7,
+      "similar_confirmed_frauds": [
+        {
+          "tx_id": "TX-0264",
+          "amount": 0.76,
+          "similarity": 0.92
+        },
+        {
+          "tx_id": "TX-0332",
+          "amount": 104.0,
+          "similarity": 0.88
+        },
+        {
+          "tx_id": "TX-0609",
+          "amount": 1.0,
+          "similarity": 0.87
+        }
+      ]
+    },
+    "text": "This $99.90 payment ranks number 5 of 584 new transactions, with a risk index of 99.9. Its closest match among 10 confirmed frauds is TX-0264 (similarity 0.92). Suggested action: refund.",
+    "action": "refund"
+  }
+]

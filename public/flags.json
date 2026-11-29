@@ -1,0 +1,410 @@
+{
+  "currency": "USD",
+  "flags": [
+    {
+      "tx_id": "TX-0135",
+      "amount": 77.89,
+      "risk_index": 100.0,
+      "rank": 1,
+      "n_new_transactions": 584,
+      "n_confirmed_frauds": 10,
+      "refund_min_risk": 60.0,
+      "refund_min_similarity": 0.7,
+      "similar_confirmed_frauds": [
+        {
+          "tx_id": "TX-0396",
+          "amount": 76.94,
+          "similarity": 0.83
+        },
+        {
+          "tx_id": "TX-0264",
+          "amount": 0.76,
+          "similarity": 0.81
+        },
+        {
+          "tx_id": "TX-0332",
+          "amount": 104.0,
+          "similarity": 0.79
+        }
+      ]
+    },
+    {
+      "tx_id": "TX-0237",
+      "amount": 0.01,
+      "risk_index": 100.0,
+      "rank": 2,
+      "n_new_transactions": 584,
+      "n_confirmed_frauds": 10,
+      "refund_min_risk": 60.0,
+      "refund_min_similarity": 0.7,
+      "similar_confirmed_frauds": [
+        {
+          "tx_id": "TX-0264",
+          "amount": 0.76,
+          "similarity": 0.89
+        },
+        {
+          "tx_id": "TX-0332",
+          "amount": 104.0,
+          "similarity": 0.75
+        },
+        {
+          "tx_id": "TX-0396",
+          "amount": 76.94,
+          "similarity": 0.74
+        }
+      ]
+    },
+    {
+      "tx_id": "TX-0657",
+      "amount": 0.01,
+      "risk_index": 100.0,
+      "rank": 3,
+      "n_new_transactions": 584,
+      "n_confirmed_frauds": 10,
+      "refund_min_risk": 60.0,
+      "refund_min_similarity": 0.7,
+      "similar_confirmed_frauds": [
+        {
+          "tx_id": "TX-0264",
+          "amount": 0.76,
+          "similarity": 0.91
+        },
+        {
+          "tx_id": "TX-0332",
+          "amount": 104.0,
+          "similarity": 0.9
+        },
+        {
+          "tx_id": "TX-0609",
+          "amount": 1.0,
+          "similarity": 0.83
+        }
+      ]
+    },
+    {
+      "tx_id": "TX-0737",
+      "amount": 0.01,
+      "risk_index": 99.9,
+      "rank": 4,
+      "n_new_transactions": 584,
+      "n_confirmed_frauds": 10,
+      "refund_min_risk": 60.0,
+      "refund_min_similarity": 0.7,
+      "similar_confirmed_frauds": [
+        {
+          "tx_id": "TX-0264",
+          "amount": 0.76,
+          "similarity": 0.94
+        },
+        {
+          "tx_id": "TX-0332",
+          "amount": 104.0,
+          "similarity": 0.91
+        },
+        {
+          "tx_id": "TX-0609",
+          "amount": 1.0,
+          "similarity": 0.9
+        }
+      ]
+    },
+    {
+      "tx_id": "TX-0481",
+      "amount": 99.9,
+      "risk_index": 99.9,
+      "rank": 5,
+      "n_new_transactions": 584,
+      "n_confirmed_frauds": 10,
+      "refund_min_risk": 60.0,
+      "refund_min_similarity": 0.7,
+      "similar_confirmed_frauds": [
+        {
+          "tx_id": "TX-0264",
+          "amount": 0.76,
+          "similarity": 0.92
+        },
+        {
+          "tx_id": "TX-0332",
+          "amount": 104.0,
+          "similarity": 0.88
+        },
+        {
+          "tx_id": "TX-0609",
+          "amount": 1.0,
+          "similarity": 0.87
+        }
+      ]
+    },
+    {
+      "tx_id": "TX-0485",
+      "amount": 24.9,
+      "risk_index": 99.9,
+      "rank": 6,
+      "n_new_transactions": 584,
+      "n_confirmed_frauds": 10,
+      "refund_min_risk": 60.0,
+      "refund_min_similarity": 0.7,
+      "similar_confirmed_frauds": [
+        {
+          "tx_id": "TX-0396",
+          "amount": 76.94,
+          "similarity": 0.85
+        },
+        {
+          "tx_id": "TX-0332",
+          "amount": 104.0,
+          "similarity": 0.83
+        },
+        {
+          "tx_id": "TX-0264",
+          "amount": 0.76,
+          "similarity": 0.79
+        }
+      ]
+    },
+    {
+      "tx_id": "TX-0081",
+      "amount": 83.38,
+      "risk_index": 99.9,
+      "rank": 7,
+      "n_new_transactions": 584,
+      "n_confirmed_frauds": 10,
+      "refund_min_risk": 60.0,
+      "refund_min_similarity": 0.7,
+      "similar_confirmed_frauds": [
+        {
+          "tx_id": "TX-0264",
+          "amount": 0.76,
+          "similarity": 0.92
+        },
+        {
+          "tx_id": "TX-0332",
+          "amount": 104.0,
+          "similarity": 0.85
+        },
+        {
+          "tx_id": "TX-0609",
+          "amount": 1.0,
+          "similarity": 0.84
+        }
+      ]
+    },
+    {
+      "tx_id": "TX-0700",
+      "amount": 238.9,
+      "risk_index": 99.8,
+      "rank": 8,
+      "n_new_transactions": 584,
+      "n_confirmed_frauds": 10,
+      "refund_min_risk": 60.0,
+      "refund_min_similarity": 0.7,
+      "similar_confirmed_frauds": [
+        {
+          "tx_id": "TX-0396",
+          "amount": 76.94,
+          "similarity": 0.89
+        },
+        {
+          "tx_id": "TX-0332",
+          "amount": 104.0,
+          "similarity": 0.85
+        },
+        {
+          "tx_id": "TX-0609",
+          "amount": 1.0,
+          "similarity": 0.84
+        }
+      ]
+    },
+    {
+      "tx_id": "TX-0266",
+      "amount": 188.52,
+      "risk_index": 99.8,
+      "rank": 9,
+      "n_new_transactions": 584,
+      "n_confirmed_frauds": 10,
+      "refund_min_risk": 60.0,
+      "refund_min_similarity": 0.7,
+      "similar_confirmed_frauds": [
+        {
+          "tx_id": "TX-0332",
+          "amount": 104.0,
+          "similarity": 0.86
+        },
+        {
+          "tx_id": "TX-0609",
+          "amount": 1.0,
+          "similarity": 0.86
+        },
+        {
+          "tx_id": "TX-0264",
+          "amount": 0.76,
+          "similarity": 0.85
+        }
+      ]
+    },
+    {
+      "tx_id": "TX-0646",
+      "amount": 99.99,
+      "risk_index": 99.8,
+      "rank": 10,
+      "n_new_transactions": 584,
+      "n_confirmed_frauds": 10,
+      "refund_min_risk": 60.0,
+      "refund_min_similarity": 0.7,
+      "similar_confirmed_frauds": [
+        {
+          "tx_id": "TX-0609",
+          "amount": 1.0,
+          "similarity": 0.84
+        },
+        {
+          "tx_id": "TX-0408",
+          "amount": 1.0,
+          "similarity": 0.83
+        },
+        {
+          "tx_id": "TX-0264",
+          "amount": 0.76,
+          "similarity": 0.81
+        }
+      ]
+    },
+    {
+      "tx_id": "TX-0655",
+      "amount": 0.77,
+      "risk_index": 99.7,
+      "rank": 11,
+      "n_new_transactions": 584,
+      "n_confirmed_frauds": 10,
+      "refund_min_risk": 60.0,
+      "refund_min_similarity": 0.7,
+      "similar_confirmed_frauds": [
+        {
+          "tx_id": "TX-0770",
+          "amount": 0.77,
+          "similarity": 0.91
+        },
+        {
+          "tx_id": "TX-0668",
+          "amount": 1.75,
+          "similarity": 0.88
+        },
+        {
+          "tx_id": "TX-0332",
+          "amount": 104.0,
+          "similarity": 0.83
+        }
+      ]
+    },
+    {
+      "tx_id": "TX-0419",
+      "amount": 30.31,
+      "risk_index": 99.7,
+      "rank": 12,
+      "n_new_transactions": 584,
+      "n_confirmed_frauds": 10,
+      "refund_min_risk": 60.0,
+      "refund_min_similarity": 0.7,
+      "similar_confirmed_frauds": [
+        {
+          "tx_id": "TX-0408",
+          "amount": 1.0,
+          "similarity": 0.81
+        },
+        {
+          "tx_id": "TX-0609",
+          "amount": 1.0,
+          "similarity": 0.8
+        },
+        {
+          "tx_id": "TX-0264",
+          "amount": 0.76,
+          "similarity": 0.79
+        }
+      ]
+    },
+    {
+      "tx_id": "TX-0788",
+      "amount": 99.99,
+      "risk_index": 99.6,
+      "rank": 13,
+      "n_new_transactions": 584,
+      "n_confirmed_frauds": 10,
+      "refund_min_risk": 60.0,
+      "refund_min_similarity": 0.7,
+      "similar_confirmed_frauds": [
+        {
+          "tx_id": "TX-0408",
+          "amount": 1.0,
+          "similarity": 0.76
+        },
+        {
+          "tx_id": "TX-0609",
+          "amount": 1.0,
+          "similarity": 0.72
+        },
+        {
+          "tx_id": "TX-0264",
+          "amount": 0.76,
+          "similarity": 0.7
+        }
+      ]
+    },
+    {
+      "tx_id": "TX-0732",
+      "amount": 824.83,
+      "risk_index": 99.5,
+      "rank": 14,
+      "n_new_transactions": 584,
+      "n_confirmed_frauds": 10,
+      "refund_min_risk": 60.0,
+      "refund_min_similarity": 0.7,
+      "similar_confirmed_frauds": [
+        {
+          "tx_id": "TX-0108",
+          "amount": 345.0,
+          "similarity": 0.83
+        },
+        {
+          "tx_id": "TX-0332",
+          "amount": 104.0,
+          "similarity": 0.77
+        },
+        {
+          "tx_id": "TX-0396",
+          "amount": 76.94,
+          "similarity": 0.67
+        }
+      ]
+    },
+    {
+      "tx_id": "TX-0227",
+      "amount": 349.08,
+      "risk_index": 99.5,
+      "rank": 15,
+      "n_new_transactions": 584,
+      "n_confirmed_frauds": 10,
+      "refund_min_risk": 60.0,
+      "refund_min_similarity": 0.7,
+      "similar_confirmed_frauds": [
+        {
+          "tx_id": "TX-0408",
+          "amount": 1.0,
+          "similarity": 0.76
+        },
+        {
+          "tx_id": "TX-0668",
+          "amount": 1.75,
+          "similarity": 0.7
+        },
+        {
+          "tx_id": "TX-0396",
+          "amount": 76.94,
+          "similarity": 0.7
+        }
+      ]
+    }
+  ]
+}
